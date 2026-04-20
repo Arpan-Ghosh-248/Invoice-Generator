@@ -1,0 +1,158 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section {
+  background: var(--background);
+  padding: 24px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.sectionTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 20px;
+  color: var(--muted-foreground);
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+}
+
+.field input,
+.field textarea,
+.field select {
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.875rem;
+  transition: border-color 0.2s;
+}
+
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.itemsTable {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tableHeader {
+  display: flex;
+  padding: 0 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+}
+
+.tableRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--muted);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.colDesc { flex: 3; }
+.colHSN { flex: 1.2; }
+.colQty { flex: 0.8; }
+.colUnit { flex: 0.8; }
+.colRate { flex: 1.2; }
+.colTax { flex: 1.2; }
+.colAction { flex: 0.5; display: flex; justify-content: flex-end; }
+
+.tableRow input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  font-size: 0.875rem;
+  padding: 8px;
+}
+
+.tableRow input:focus {
+  outline: none;
+  background: var(--background);
+  border-radius: 4px;
+}
+
+.amount {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--primary);
+  padding: 8px 16px;
+  border: 1px solid var(--primary);
+  border-radius: 9999px;
+  transition: all 0.2s;
+}
+
+.addBtn:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.removeBtn {
+  color: #ef4444;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.removeBtn:hover {
+  background: #fee2e2;
+}
